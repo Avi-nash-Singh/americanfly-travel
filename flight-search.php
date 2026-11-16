@@ -1669,6 +1669,10 @@ function getRouteText($flight)
                 </div>
             </div>
 
+            <div class="loader-cards" style="border-top: 1px solid rgba(255, 255, 255, 0.10); display: flex; align-items: center; justify-content: center;padding-top: 15px; margin-top: 15px;">
+                <img src="./assets/cards.webp" alt="" srcset="" style="max-width: 16rem">
+            </div>
+
         </div>
 
     </div>
@@ -2481,22 +2485,6 @@ function getRouteText($flight)
         /* =====================================================
            DATE PICKERS
         ====================================================== */
-        const startPicker = flatpickr(
-            '#modifyStartDateDisplay',
-            {
-                dateFormat: 'Y-m-d',
-                minDate: 'today',
-                defaultDate: '<?php echo $start_date; ?>',
-                onChange: function (selectedDates, dateStr) {
-                    $('#modifyStartDate').val(dateStr);
-                    endPicker.set(
-                        'minDate',
-                        new Date(selectedDates[0].getTime() + 86400000)
-                    );
-                }
-            }
-        );
-
         const endPicker = flatpickr(
             '#modifyEndDateDisplay',
             {
@@ -2505,6 +2493,35 @@ function getRouteText($flight)
                 defaultDate: '<?php echo $end_date; ?>',
                 onChange: function (selectedDates, dateStr) {
                     $('#modifyEndDate').val(dateStr);
+                }
+            }
+        );
+
+        const startPicker = flatpickr(
+            '#modifyStartDateDisplay',
+            {
+                dateFormat: 'Y-m-d',
+                minDate: 'today',
+                defaultDate: '<?php echo $start_date; ?>',
+                onChange: function (selectedDates, dateStr) {
+                    if (!selectedDates.length) return;
+
+                    // 1. Sync hidden input for start date
+                    $('#modifyStartDate').val(dateStr);
+
+                    // 2. Calculate date exactly 7 days (1 week) ahead
+                    const departDate = selectedDates[0];
+                    const returnDate = new Date(departDate.getTime() + (7 * 24 * 60 * 60 * 1000));
+
+                    // 3. Format to YYYY-MM-DD
+                    const year = returnDate.getFullYear();
+                    const month = String(returnDate.getMonth() + 1).padStart(2, '0');
+                    const day = String(returnDate.getDate()).padStart(2, '0');
+                    const formattedReturnDate = `${year}-${month}-${day}`;
+
+                    // 4. Update return picker minDate and auto-select the 7-day date
+                    endPicker.set('minDate', dateStr);
+                    endPicker.setDate(formattedReturnDate, true); // true triggers endPicker onChange to update #modifyEndDate
                 }
             }
         );

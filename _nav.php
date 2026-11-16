@@ -7,7 +7,7 @@
             <div class="flight-header__logo-badges">
               <!-- Logo Div -->
               <div class="flight-header__logo">
-                <a href="#" class="flight-header__logo-link">
+                <a href="index.php" class="flight-header__logo-link">
                   <img
                     src="assets/logo-new.png"
                     alt="American Fly Logo"
@@ -66,7 +66,7 @@
           <div
             class="flight-navbar__container d-flex align-items-center justify-content-between"
           >
-            <a href="#" class="flight-header__logo-link d-block d-md-none">
+            <a href="index.php" class="flight-header__logo-link d-block d-md-none">
               <img
                 src="assets/logo-new.png"
                 alt="American Fly Logo"

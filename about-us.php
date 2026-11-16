@@ -21,6 +21,10 @@
       crossorigin="anonymous"
       referrerpolicy="no-referrer"
     />
+        <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
     <link rel="stylesheet" href="css/index.css" />
   </head>
 
@@ -312,9 +316,8 @@
             <div class="flight-about-section__content">
               <h3 class="flight-about-section__content-title">Who We Are</h3>
               <p class="flight-about-section__content-text">
-                American Fly operates under the trading name FLY2WORLD UK LTD,
-                headquartered at 450 Bath Road, West Drayton, England, UB7 0EB. We are a
-                UK-based travel agency offering expert booking services for
+                American Fly operates under the trading name FLY2WORLD UK LTD, a UK-registered company (Company Registration Number: 14919426), headquartered at 450 Bath Road, West Drayton, England, UB7 0EB. 
+                We are a UK-based travel agency offering expert booking services for
                 destinations across the globe. While we cater to all major
                 international routes, we take pride in offering exceptional
                 deals—thanks to our trusted supplier network—particularly for

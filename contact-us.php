@@ -87,7 +87,7 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  background: #6f7d94;
+  background: #009eee;
   border-radius: 50%;
   margin: 0 auto 18px;
 }
