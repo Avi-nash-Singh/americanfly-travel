@@ -8489,3 +8489,76 @@ ul.navbar-nav {
     }
 
      
+
+    /* FOR NAVUGATION MOBILE VIEW */
+    /* ============================================
+   FIX NESTED DROPDOWNS IN MOBILE VIEW
+   Add at the END of style.css
+   ============================================ */
+@media (max-width: 991.98px) {
+  .flight-navbar__menu-item--has-dropdown,
+  .flight-navbar__dropdown-item--has-submenu {
+    width: 100%;
+    text-align: center;
+  }
+
+  /* Stack Destinations dropdown directly underneath Destinations */
+  .flight-navbar__dropdown,
+  .flight-navbar__submenu {
+    position: static !important;
+    left: auto !important;
+    top: auto !important;
+    width: 100% !important;
+    min-width: 100% !important;
+    margin: 0 !important;
+    transform: none !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    box-shadow: none !important;
+    border-radius: 0 !important;
+    display: none;
+    padding: 0 !important;
+  }
+
+  /* Show on hover/focus (or when .is-open is added by JS) */
+  .flight-navbar__menu-item--has-dropdown:hover > .flight-navbar__dropdown,
+  .flight-navbar__menu-item--has-dropdown:focus-within > .flight-navbar__dropdown,
+  .flight-navbar__menu-item--has-dropdown.is-open > .flight-navbar__dropdown {
+    display: block;
+  }
+
+  /* Stack city submenu directly underneath the country */
+  .flight-navbar__dropdown-item--has-submenu:hover > .flight-navbar__submenu,
+  .flight-navbar__dropdown-item--has-submenu:focus-within > .flight-navbar__submenu,
+  .flight-navbar__dropdown-item--has-submenu.is-open > .flight-navbar__submenu {
+    display: block;
+  }
+
+  /* Visual hierarchy (nested styling) */
+  .flight-navbar__dropdown {
+    background-color: #f4f7fb;
+  }
+
+  .flight-navbar__dropdown-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 10px 16px;
+    color: #031b38;
+    font-weight: 700;
+    border-bottom: 1px solid #dde5ef;
+  }
+
+  .flight-navbar__submenu {
+    background-color: #e6eef7;
+  }
+
+  .flight-navbar__submenu-link {
+    display: block;
+    padding: 9px 16px;
+    color: #1e3146;
+    text-align: center;
+    border-bottom: 1px solid #d2deec;
+  }
+}

@@ -103,62 +103,56 @@
                   >Destinations <span class="flight-navbar__dropdown-arrow">▼</span></a
                 >
                 <ul class="flight-navbar__dropdown">
-                  <li class="flight-navbar__dropdown-item">
-                    <a
-                      href="destination-chicago.php"
-                      class="flight-navbar__dropdown-link"
-                      >Chicago</a
-                    >
+                  <!-- United States -->
+                  <li class="flight-navbar__dropdown-item flight-navbar__dropdown-item--has-submenu">
+                    <a href="#" class="flight-navbar__dropdown-link">
+                      United States <span class="flight-navbar__dropdown-arrow" style="float: right;">▸</span>
+                    </a>
+                    <ul class="flight-navbar__submenu">
+                      <li class="flight-navbar__submenu-item">
+                        <a href="destination-chicago.php" class="flight-navbar__submenu-link">Chicago</a>
+                      </li>
+                      <li class="flight-navbar__submenu-item">
+                        <a href="destination-las-vegas.php" class="flight-navbar__submenu-link">Las Vegas</a>
+                      </li>
+                      <li class="flight-navbar__submenu-item">
+                        <a href="destination-los-angeles.php" class="flight-navbar__submenu-link">Los Angeles</a>
+                      </li>
+                      <li class="flight-navbar__submenu-item">
+                        <a href="destination-miami.php" class="flight-navbar__submenu-link">Miami</a>
+                      </li>
+                      <li class="flight-navbar__submenu-item">
+                        <a href="destination-new-york.php" class="flight-navbar__submenu-link">New York</a>
+                      </li>
+                      <li class="flight-navbar__submenu-item">
+                        <a href="destination-orlando.php" class="flight-navbar__submenu-link">Orlando</a>
+                      </li>
+                      <li class="flight-navbar__submenu-item">
+                        <a href="destination-san-francisco.php" class="flight-navbar__submenu-link">San Francisco</a>
+                      </li>
+                      <li class="flight-navbar__submenu-item">
+                        <a href="destination-washington-dc.php" class="flight-navbar__submenu-link">Washington DC</a>
+                      </li>
+                    </ul>
                   </li>
-                  <li class="flight-navbar__dropdown-item">
-                    <a
-                      href="destination-las-vegas.php"
-                      class="flight-navbar__dropdown-link"
-                      >Las Vegas</a
-                    >
-                  </li>
-                  <li class="flight-navbar__dropdown-item">
-                    <a
-                      href="destination-los-angeles.php"
-                      class="flight-navbar__dropdown-link"
-                      >Los Angeles</a
-                    >
-                  </li>
-                  <li class="flight-navbar__dropdown-item">
-                    <a
-                      href="destination-miami.php"
-                      class="flight-navbar__dropdown-link"
-                      >Miami</a
-                    >
-                  </li>
-                  <li class="flight-navbar__dropdown-item">
-                    <a
-                      href="destination-new-york.php"
-                      class="flight-navbar__dropdown-link"
-                    >New York</a
-                    >
-                  </li>
-                  <li class="flight-navbar__dropdown-item">
-                    <a
-                      href="destination-orlando.php"
-                      class="flight-navbar__dropdown-link"
-                      >Orlando</a
-                    >
-                  </li>
-                  <li class="flight-navbar__dropdown-item">
-                    <a
-                      href="destination-san-francisco.php"
-                      class="flight-navbar__dropdown-link"
-                      >San Francisco</a
-                    >
-                  </li>
-                  <li class="flight-navbar__dropdown-item">
-                    <a
-                      href="destination-washington-dc.php"
-                      class="flight-navbar__dropdown-link"
-                      >Washington DC</a
-                    >
-                  </li>
+
+                  <!-- Australia -->
+                  <!-- <li class="flight-navbar__dropdown-item flight-navbar__dropdown-item--has-submenu">
+                    <a href="#" class="flight-navbar__dropdown-link">
+                      Australia <span class="flight-navbar__dropdown-arrow" style="float: right;">▸</span>
+                    </a>
+                    <ul class="flight-navbar__submenu">
+                      <li class="flight-navbar__submenu-item">
+                        <a href="destination-sydney.php" class="flight-navbar__submenu-link">Sydney</a>
+                      </li>
+                      <li class="flight-navbar__submenu-item">
+                        <a href="destination-melbourne.php" class="flight-navbar__submenu-link">Melbourne</a>
+                      </li>
+                      <li class="flight-navbar__submenu-item">
+                        <a href="destination-brisbane.php" class="flight-navbar__submenu-link">Brisbane</a>
+                      </li>
+                    </ul>
+                  </li> -->
                 </ul>
               </li>
               <li class="flight-navbar__menu-item">

@@ -604,39 +604,214 @@
 
 /* Mobile */
 @media (max-width: 600px) {
-  .footer__links h4 {
-    font-size: 14px;
-    margin-bottom: 16px;
+    .footer__links h4 {
+      font-size: 14px;
+      margin-bottom: 16px;
+    }
+
+    .footer__links li a {
+      font-size: 13px;
+    }
+
+    .footer__contact-item span {
+      font-size: 12px;
+    }
+
+    .footer__contact-item a {
+      font-size: 14px;
+    }
+
+    .footer__trust-item h5 {
+      font-size: 12px;
+    }
+
+    .footer__trust-item p {
+      font-size: 11px;
+    }
+
+    .footer__summary p {
+      font-size: 12px;
+    }
+
+    .footer__copyright p {
+      font-size: 12px;
+    }
   }
 
-  .footer__links li a {
-    font-size: 13px;
-  }
+    /* ==========================================
+      MOBILE STICKY ACTION BAR (Mobile Only)
+    ========================================== */
+    .mobile-sticky-bar {
+      display: none;
+    }
 
-  .footer__contact-item span {
-    font-size: 12px;
-  }
+    @media (max-width: 767.98px) {
+      /* 1. Hide floating WhatsApp icon on mobile */
+      .nz-wa-float {
+        display: none !important;
+      }
 
-  .footer__contact-item a {
-    font-size: 14px;
-  }
+      /* Prevent fixed bottom bar from covering footer copyright */
+      body {
+        padding-bottom: 72px;
+      }
 
-  .footer__trust-item h5 {
-    font-size: 12px;
-  }
+      /* Fixed bottom bar */
+      .mobile-sticky-bar {
+        position: fixed;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        z-index: 1040;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 8px;
+        padding: 8px;
+        background: #03172f;
+        border-top: 1px solid rgba(255, 255, 255, 0.12);
+        box-shadow: 0 -4px 16px rgba(0, 0, 0, 0.35);
+      }
 
-  .footer__trust-item p {
-    font-size: 11px;
-  }
+      .mobile-sticky-btn {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 4px;
+        padding: 9px 6px;
+        border-radius: 6px;
+        color: #fff;
+        font-size: 12px;
+        font-weight: 700;
+        line-height: 1.2;
+        text-decoration: none;
+        border: none;
+        cursor: pointer;
+        transition: opacity 0.2s ease;
+      }
 
-  .footer__summary p {
-    font-size: 12px;
-  }
+      .mobile-sticky-btn i {
+        font-size: 16px;
+      }
 
-  .footer__copyright p {
-    font-size: 12px;
-  }
-}
+      .mobile-sticky-btn:hover,
+      .mobile-sticky-btn:active {
+        color: #fff;
+        opacity: 0.9;
+      }
+
+      .mobile-sticky-btn--call {
+        background: #031b38;
+        border: 1px solid rgba(255, 255, 255, 0.85);
+      }
+
+      .mobile-sticky-btn--quote {
+        background: #d91e2b;
+      }
+
+      .mobile-sticky-btn--wa {
+        background: #0c8c51;
+      }
+    }
+
+    /* Modal Form Styling */
+    #mobileQuoteModal .modal-content {
+      border-radius: 10px;
+      overflow: hidden;
+      border: none;
+    }
+
+    #mobileQuoteModal .modal-header {
+      background: #031b38;
+      color: #fff;
+      border-bottom: 2px solid #00b9f2;
+    }
+
+    #mobileQuoteModal .btn-close {
+      filter: invert(1) grayscale(100%) brightness(200%);
+    }
+
+    #mobileQuoteModal .dest-form-field {
+      margin-bottom: 14px;
+    }
+
+    #mobileQuoteModal .dest-form-label {
+      display: block;
+      margin-bottom: 5px;
+      font-size: 13px;
+      font-weight: 600;
+      color: #031b38;
+    }
+
+    #mobileQuoteModal .dest-form-input-wrap {
+      position: relative;
+    }
+
+    #mobileQuoteModal .dest-form-icon {
+      position: absolute;
+      left: 12px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: #6c7a89;
+      font-size: 14px;
+    }
+
+    #mobileQuoteModal .dest-form-input {
+      width: 100%;
+      padding: 10px 12px 10px 36px;
+      border: 1px solid #ced4da;
+      border-radius: 6px;
+      font-size: 14px;
+      outline: none;
+    }
+
+    #mobileQuoteModal .dest-form-input:focus {
+      border-color: #00b9f2;
+      box-shadow: 0 0 0 0.15rem rgba(0, 185, 242, 0.25);
+    }
+
+    #mobileQuoteModal .dest-form-consent {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      margin-bottom: 14px;
+      font-size: 12px;
+      line-height: 1.4;
+      color: #495057;
+    }
+
+    #mobileQuoteModal .dest-form-consent input {
+      margin-top: 3px;
+    }
+
+    #mobileQuoteModal .dest-form-btn {
+      width: 100%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 11px 16px;
+      border: none;
+      border-radius: 6px;
+      background: #d91e2b;
+      color: #fff;
+      font-size: 14px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    #mobileQuoteModal .dest-form-btn:disabled {
+      background: #9aa5b1;
+      cursor: not-allowed;
+      opacity: 0.75;
+    }
+
+    #mqFormStatus {
+      font-size: 12px;
+      margin-bottom: 10px;
+      color: #031b38;
+      min-height: 16px;
+    }
 
   </style>
 <footer class="footer">
@@ -818,6 +993,165 @@
     <i class="fa-brands fa-whatsapp"></i>
   </a>
 <!-- WhatsAPP Widget End  -->
+ <!-- Mobile Sticky Bottom Bar (Mobile Only) -->
+<div class="mobile-sticky-bar" aria-label="Quick contact actions">
+  <a href="tel:02031375177" class="mobile-sticky-btn mobile-sticky-btn--call">
+    <i class="fa-solid fa-phone"></i>
+    <span>Call Now</span>
+  </a>
+
+  <button
+    type="button"
+    class="mobile-sticky-btn mobile-sticky-btn--quote"
+    data-bs-toggle="modal"
+    data-bs-target="#mobileQuoteModal"
+  >
+    <i class="fa-solid fa-paper-plane"></i>
+    <span>Get Free Quote</span>
+  </button>
+
+  <a
+    href="https://api.whatsapp.com/send?phone=447446512247&text=Hi%20%F0%9F%91%8B%20I%E2%80%99m%20interested%20in%20booking%20a%20trip."
+    class="mobile-sticky-btn mobile-sticky-btn--wa"
+    target="_blank"
+    rel="noopener noreferrer"
+  >
+    <i class="fa-brands fa-whatsapp"></i>
+    <span>WhatsApp</span>
+  </a>
+</div>
+
+<!-- Mobile Get Free Quote Modal -->
+<div
+  class="modal fade"
+  id="mobileQuoteModal"
+  tabindex="-1"
+  aria-labelledby="mobileQuoteModalLabel"
+  aria-hidden="true"
+>
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title fw-bold" id="mobileQuoteModalLabel">Get a Free Quote</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+
+      <div class="modal-body">
+        <form
+          method="post"
+          action="https://script.google.com/macros/s/AKfycbylLx1ziaTlcCnzoG6MkCYfnjh7cF12VbZf9h2OE2gZmoAm0xH6KK6dqyoeDE91fwM/exec"
+          target="mqGoogleSheetResponseFrame"
+          id="mobileQuoteForm"
+          novalidate
+        >
+          <!-- Google Sheets fields -->
+          <input type="hidden" name="formGoogleSheetName" value="AmericanFly Lead Sheet">
+          <input type="hidden" name="formName" value="Mobile Quick Quote">
+          <input type="hidden" name="page_url" id="mqPageUrl" value="">
+
+          <!-- Honeypot: genuine visitors should leave this empty -->
+          <div
+            aria-hidden="true"
+            style="position:absolute;left:-10000px;top:auto;width:1px;height:1px;overflow:hidden;"
+          >
+            <label for="mqWebsiteUrl">Leave this field empty</label>
+            <input
+              type="text"
+              id="mqWebsiteUrl"
+              name="honeypot"
+              tabindex="-1"
+              autocomplete="off"
+            >
+          </div>
+
+          <!-- Full Name -->
+          <div class="dest-form-field">
+            <label class="dest-form-label" for="mqName">Full Name *</label>
+            <div class="dest-form-input-wrap">
+              <i class="fa-solid fa-user dest-form-icon"></i>
+              <input
+                type="text"
+                id="mqName"
+                name="first_name"
+                class="dest-form-input"
+                placeholder="e.g. John Smith"
+                autocomplete="name"
+                required
+              >
+            </div>
+          </div>
+
+          <!-- Contact Number -->
+          <div class="dest-form-field">
+            <label class="dest-form-label" for="mqPhone">Contact Number *</label>
+            <div class="dest-form-input-wrap">
+              <i class="fa-solid fa-phone dest-form-icon"></i>
+              <input
+                type="tel"
+                id="mqPhone"
+                name="phone"
+                class="dest-form-input"
+                placeholder="e.g. 07123 456789"
+                autocomplete="tel"
+                required
+              >
+            </div>
+          </div>
+
+          <!-- Email Address -->
+          <div class="dest-form-field">
+            <label class="dest-form-label" for="mqEmail">Email Address *</label>
+            <div class="dest-form-input-wrap">
+              <i class="fa-solid fa-envelope dest-form-icon"></i>
+              <input
+                type="email"
+                id="mqEmail"
+                name="email"
+                class="dest-form-input"
+                placeholder="e.g. john@example.com"
+                autocomplete="email"
+                required
+              >
+            </div>
+          </div>
+
+          <!-- Mandatory consent -->
+          <div class="dest-form-consent">
+            <input
+              type="checkbox"
+              id="mqConsent"
+              name="contact_consent"
+              value="yes"
+              required
+              checked
+            >
+            <label for="mqConsent">
+              I agree to be contacted by an American Fly specialist via phone,
+              email, or WhatsApp regarding this inquiry. *
+            </label>
+          </div>
+
+          <!-- Form status -->
+          <p id="mqFormStatus" role="status" aria-live="polite"></p>
+
+          <!-- Submit (disabled until all fields are filled) -->
+          <button type="submit" class="dest-form-btn" id="mqSubmitBtn" disabled>
+            <i class="fa-solid fa-paper-plane"></i>
+            <span>Get Free Quote</span>
+          </button>
+        </form>
+
+        <!-- Hidden iframe receives the Google Apps Script response -->
+        <iframe
+          name="mqGoogleSheetResponseFrame"
+          id="mqGoogleSheetResponseFrame"
+          title="Mobile quote form submission response"
+          style="display:none;"
+        ></iframe>
+      </div>
+    </div>
+  </div>
+</div>
      <!--Start of Tawk.to Script-->
     <script type="text/javascript">
         var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
@@ -918,3 +1252,99 @@
 });
 </script>
      <!-- SNOWFALL END  -->
+
+     <script>
+(function () {
+  const form = document.getElementById('mobileQuoteForm');
+  if (!form) return;
+
+  const nameInput = document.getElementById('mqName');
+  const phoneInput = document.getElementById('mqPhone');
+  const emailInput = document.getElementById('mqEmail');
+  const consentInput = document.getElementById('mqConsent');
+  const honeypot = document.getElementById('mqWebsiteUrl');
+  const pageUrl = document.getElementById('mqPageUrl');
+  const status = document.getElementById('mqFormStatus');
+  const submitButton = document.getElementById('mqSubmitBtn');
+  const responseFrame = document.getElementById('mqGoogleSheetResponseFrame');
+
+  let submitting = false;
+  let submissionStarted = false;
+  let redirectTimer = null;
+
+  pageUrl.value = window.location.href;
+
+  // Enable submit button only when all required fields are filled & valid
+  function toggleSubmitButton() {
+    if (submitting) {
+      submitButton.disabled = true;
+      return;
+    }
+
+    const allFilled =
+      nameInput.value.trim() !== '' &&
+      phoneInput.value.trim() !== '' &&
+      emailInput.value.trim() !== '' &&
+      consentInput.checked;
+
+    submitButton.disabled = !allFilled;
+  }
+
+  [nameInput, phoneInput, emailInput].forEach(function (input) {
+    input.addEventListener('input', toggleSubmitButton);
+  });
+  consentInput.addEventListener('change', toggleSubmitButton);
+
+  // Initial check
+  toggleSubmitButton();
+
+  form.addEventListener('submit', function (event) {
+    pageUrl.value = window.location.href;
+
+    if (!form.checkValidity()) {
+      event.preventDefault();
+      form.reportValidity();
+      return;
+    }
+
+    // Honeypot filled: block submission
+    if (honeypot.value.trim() !== '') {
+      event.preventDefault();
+      status.textContent = 'Unable to submit this form. Please try again.';
+      return;
+    }
+
+    if (submitting) {
+      event.preventDefault();
+      return;
+    }
+
+    submitting = true;
+    submissionStarted = true;
+    submitButton.disabled = true;
+    submitButton.querySelector('span').textContent = 'Submitting...';
+    status.textContent = 'Submitting your enquiry. Please wait.';
+
+    redirectTimer = window.setTimeout(function () {
+      if (submissionStarted) {
+        submitting = false;
+        submissionStarted = false;
+        submitButton.querySelector('span').textContent = 'Get Free Quote';
+        toggleSubmitButton();
+        status.textContent = 'We could not confirm submission. Please try again.';
+      }
+    }, 15000);
+  });
+
+  responseFrame.addEventListener('load', function () {
+    if (!submissionStarted) return;
+
+    submissionStarted = false;
+    if (redirectTimer) {
+      window.clearTimeout(redirectTimer);
+    }
+
+    window.location.href = 'thank-you.php';
+  });
+})();
+</script>
